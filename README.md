@@ -89,5 +89,3 @@ T3仅提供地图截图，技能指出缺少剖切线、方向和高程，停止
 - WHO，Outdoor Spaces and Buildings：https://extranet.who.int/agefriendlyworld/age-friendly-practices/outdoor-spaces-and-buildings/
 - Agent Skills规范：https://agentskills.io/specification
 - OpenAI，Build skills：https://learn.chatgpt.com/docs/build-skills
-
-本轮由用户授权助手代拟空间任务。ChatGPT辅助编写规则、节点建模、代码、图像生成和汇报整理，记录真实工具行为。提交作者需理解并能够解释核心规则、设计取舍与测试结论。现有资料不包括作者姓名与学号。
