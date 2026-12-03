@@ -1,0 +1,41 @@
+{
+  "test": "T2-final",
+  "request": "使用 $park-space-render。读取项目 SKILL.md 与对应模型清单，按同源模型制图分支生成section，另存新输出。",
+  "started_at_utc": "2026-11-30T15:05:28.173343+00:00",
+  "skill_sha256": "9a8b1d14bdb197c69392a6a033cbe88d45abb6f47c21f4c8c6a9325c268e5ff6",
+  "script_sha256": "b47937e543f4f6676094ffc7c4fa3b9b38a3d0d62788d278315a8fd1cd0917a8",
+  "model_sha256_before": "8c4814fd9189e338fca6a18ae999b18a9b09d23115545d35b865340966f425e9",
+  "runtime": "Blender 4.3.2",
+  "command": [
+    "blender",
+    "-b",
+    "-t",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/workspace/scratch/0c008278d914/recheck/course/.agents/skills/park-space-render/scripts/render_view.py",
+    "--",
+    "--model",
+    "/workspace/scratch/0c008278d914/recheck/course/model/node-v01.blend",
+    "--manifest",
+    "/workspace/scratch/0c008278d914/recheck/course/model/scene-manifest.json",
+    "--view",
+    "section",
+    "--out",
+    "/workspace/scratch/0c008278d914/recheck/course/examples/output/section-recheck-v03.png"
+  ],
+  "expected": "valid PNG; source unchanged",
+  "finished_at_utc": "2026-11-30T15:05:34.956534+00:00",
+  "exit_code": 0,
+  "log": "records/T2-final-recheck.log",
+  "output": "examples/output/section-recheck-v03.png",
+  "output_exists": true,
+  "model_sha256_after": "8c4814fd9189e338fca6a18ae999b18a9b09d23115545d35b865340966f425e9",
+  "image_size": [
+    1440,
+    600
+  ],
+  "output_sha256": "65067c6370b8e355d9a9a8e9479001cc2a9447a3d7c011477e3e2b315c2fe2b8",
+  "pass": true
+}

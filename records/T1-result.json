@@ -1,0 +1,17 @@
+{
+  "completed_at": "2026-11-30T14:35:24.432393+00:00",
+  "actual_output": "/workspace/scratch/0c008278d914/park_space_project/examples/output/perspective-timber-v01.png",
+  "tool_output_original": "/workspace/scratch/0c008278d914/generated_images/exec-e774aec8-a23c-4da9-93fe-b378322d0915.png",
+  "sha256": "adff7ea4b5cf8af2331345dd4ad38dbfba01dd788d7941c5f22efe7d90dae4d1",
+  "run_status": "success",
+  "visual_checks": {
+    "tree_count": 3,
+    "pergola_post_count": 4,
+    "bench_count": 2,
+    "people_count": 4,
+    "target_material": "timber visible",
+    "path": "continuous front gray strip visible",
+    "projection": "same elevated view in broad arrangement; measurement-level registration not verified"
+  },
+  "acceptance": "visual arrangement passed; dimensional precision refers to source model"
+}

@@ -1,0 +1,9 @@
+{
+  "slide_count": 16,
+  "pptx_sha256": "f856fd65123d6bfcd8180e26b31a8c699ed145a8afa0f25855511326cb3c5151",
+  "package_integrity": "pass",
+  "layout_findings": 0,
+  "native_tables": 4,
+  "artifact_tool_import_passed": true,
+  "note": "Final portable PPTX was rendered and visually reviewed. Not tested in native Microsoft PowerPoint."
+}

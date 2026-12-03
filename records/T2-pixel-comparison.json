@@ -1,0 +1,5 @@
+{
+  "outside_seat_envelope_mean_abs_rgb": 4.008903503146134,
+  "outside_seat_envelope_fraction_mean_rgb_diff_gt10": 0.08376312076447827,
+  "outside_seat_envelope_fraction_any_pixel_diff": 0.9728873164161874
+}

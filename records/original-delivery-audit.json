@@ -1,0 +1,112 @@
+{
+  "skill_sha256": "9a8b1d14bdb197c69392a6a033cbe88d45abb6f47c21f4c8c6a9325c268e5ff6",
+  "model_sha256": "8c4814fd9189e338fca6a18ae999b18a9b09d23115545d35b865340966f425e9",
+  "image_checks": [
+    {
+      "file": "examples/output/perspective-timber-v01.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "valid": true,
+      "sha256": "adff7ea4b5cf8af2331345dd4ad38dbfba01dd788d7941c5f22efe7d90dae4d1"
+    },
+    {
+      "file": "examples/output/section-v02.png",
+      "size": [
+        1440,
+        600
+      ],
+      "valid": true,
+      "sha256": "c81029ba7915602290aefffdf113a0f29c26d371a4e5f666ff720df01eb7f08b"
+    },
+    {
+      "file": "examples/output/perspective-brick-v01.png",
+      "size": [
+        1536,
+        1024
+      ],
+      "valid": true,
+      "sha256": "e78c71d1c585cbdc72c9e2ce32226d0e096a40f080294b30c868007ca6c1c824"
+    },
+    {
+      "file": "examples/output/plan-v02.png",
+      "size": [
+        1440,
+        960
+      ],
+      "valid": true,
+      "sha256": "190d47826452d40f396259da3e2e2201ab79b5319eb924e0df4ebca34f21677d"
+    },
+    {
+      "file": "examples/output/plan-v01.png",
+      "size": [
+        1440,
+        960
+      ],
+      "valid": true,
+      "sha256": "646b600de496074355f29a6c00afd7143a3b5223e1dfadb0dd8139b167149d54"
+    },
+    {
+      "file": "examples/output/section-v01.png",
+      "size": [
+        1440,
+        960
+      ],
+      "valid": true,
+      "sha256": "d51e2a015f4ff3b37c05c2b250134268d5fdd23f0e405b0becce3ee2e35d604f"
+    },
+    {
+      "file": "examples/input/perspective-base.png",
+      "size": [
+        1440,
+        960
+      ],
+      "valid": true,
+      "sha256": "1c014b2f461e84d25d09e329243d72a2a0eb127d8d8873c4a79cfbb608ce9308"
+    },
+    {
+      "file": "examples/input/site-context.png",
+      "size": [
+        781,
+        672
+      ],
+      "valid": true,
+      "sha256": "ac8da30a796e7f88ce8e164145d391940db3fd88255e4cefabbe80af07279661"
+    }
+  ],
+  "pdf_same_page_count": true,
+  "pdf_render_page_equal": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "pdf_annotation_count": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "pptx_bytes_match_archive": true
+}

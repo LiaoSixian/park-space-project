@@ -1,0 +1,7 @@
+{
+  "skill": "park-space-render",
+  "initial_version": "2a49a8b9c602699d3a3a7add7fa61c74eeea4115",
+  "T1_T2_T3_used_skill_sha256": "eeeee1996b9a9dfc94c1b6f08b9d2c6ed2bf8842d5c9293c6ccee60ed2bf8e71",
+  "current_skill_sha256": "9a8b1d14bdb197c69392a6a033cbe88d45abb6f47c21f4c8c6a9325c268e5ff6",
+  "note": "After T2 the acceptance text was clarified to distinguish visual anchor preservation from exact outside-region pixels. Plan/section adapter also caps cut surfaces and uses light backgrounds."
+}

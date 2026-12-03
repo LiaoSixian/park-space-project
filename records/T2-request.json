@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-30T14:35:24.441537+00:00",
+  "skill": "park-space-render",
+  "input": "examples/output/perspective-timber-v01.png",
+  "input_sha256": "adff7ea4b5cf8af2331345dd4ad38dbfba01dd788d7941c5f22efe7d90dae4d1",
+  "changed_condition": "bench horizontal seat slats only, brick-red",
+  "tool": "image_gen__imagegen",
+  "prompt": "Use case: precise-object-edit. Edit the supplied architectural rendering. Make exactly ONE change: change ONLY the horizontal seating slats on BOTH long benches from natural brown wood to a muted matte brick-red finish, approximately #A34F3E. The VERTICAL BACKRESTS must remain their original natural brown wood. The pergola roof slats must remain their original natural brown wood. Keep absolutely the same camera, crop, platform, uninterrupted front gray path, three tree trunks and crowns, four columns, two benches, all four people, clothes, positions, posture, lighting and shadows. Do not recolor the bench legs, backrests, roof, trees, paving or people. Do not add labels, text, buildings, trees or furniture. Preserve the same 3:2 aspect ratio and composition. This is the second controlled material test of a design proposal. Return the edited image."
+}

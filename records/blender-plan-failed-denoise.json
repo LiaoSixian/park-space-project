@@ -1,0 +1,26 @@
+{
+  "started_at": "2026-11-30T14:31:33.841450+00:00",
+  "ended_at": "2026-11-30T14:31:35.043499+00:00",
+  "command": [
+    "blender",
+    "-b",
+    "-t",
+    "4",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "/home/agent/.codex/skills/remote-skills/park-space-render/scripts/render_view.py",
+    "--",
+    "--model",
+    "/workspace/scratch/0c008278d914/park_space_project/model/node-v01.blend",
+    "--manifest",
+    "/workspace/scratch/0c008278d914/park_space_project/model/scene-manifest.json",
+    "--view",
+    "plan",
+    "--out",
+    "/workspace/scratch/0c008278d914/park_space_project/examples/output/plan-v01.png"
+  ],
+  "exit_code": 1,
+  "output_exists": false,
+  "output_bytes": 0
+}
