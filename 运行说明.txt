@@ -1,0 +1,14 @@
+黑沙环公园临街公共空间微更新设计
+Skill：park-space-render
+作者姓名与学号：待填写
+
+1. 先阅读README.md与reports/核查记录.md。
+2. 执行用Skill位于.agents/skills/park-space-render/SKILL.md。
+3. 运行需Blender 4.3.2或具备相应API的Blender。生成式透视分支另外需要实际image_gen工具。
+4. 模型与视图清单位于model/，输入与真实输出在examples/。本轮复测输出以-recheck-v03.png结尾。
+5. 从项目根目录运行README中给出的Blender命令，输出到新的文件名。不会把修改保存回源模型。
+6. 最终版本T1-final/T2-final/T3-final记录在tests/test-log.md及records/current-version-recheck.json。
+7. 早期生成式G1/G2对应原records/T1、T2文件。树冠区域外变化与早期版本哈希勘误均保留。
+8. 双击reports/内PPTX或PDF查看16页汇报；records/execution-record.html可查看整理后的实际运行过程。
+9. GitHub尚未发布。PUBLISHING.md提供无需插件的发布入口。填写真实远程URL与GitHub Commit后再提交。
+10. 节点尺寸属于方案设定，现场边界/高差与行为观察、此前A1/框架作业/教师反馈仍待补。
